@@ -1,0 +1,6 @@
+{
+  "name": "Yeobaek",
+  "description": "Yeobaek - The Beauty of Empty Space Café Experience and Management Portal",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
